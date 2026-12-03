@@ -1,0 +1,6 @@
+print(int("42"))
+print(int(7.9))
+print(float("3.5"))
+print(float(10))
+print(str(100))
+print(str(2.5))
